@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/receipt-md/main/schema/receipt-md.schema.json",
+  "merchant": {
+    "name": "Livraria Lanterna & Pena",
+    "tagline": "Livros novos e velhos",
+    "address": ["Rua das Amoreiras 12", "1000-000 Exemplópolis"],
+    "phone": "+351 210 000 000",
+    "email": "ola@lanterna.example.com",
+    "taxId": "500 000 000"
+  },
+  "receipt": { "number": "2026/001742", "date": "2026-04-18", "time": "16:22", "cashier": "Inês", "register": "2" },
+  "currency": "EUR",
+  "locale": "pt-PT",
+  "lang": "pt",
+  "items": [
+    { "name": "O Jardim das Marés", "note": "romance, capa mole", "price": 16.9, "tax": "iva6" },
+    { "name": "Atlas de Aves do Atlântico", "note": "edição ilustrada", "price": 29.5, "tax": "iva6" },
+    { "name": "Caderno de capa de linho", "qty": 2, "price": 7.9, "tax": "iva23" },
+    { "name": "Marcador de livros em latão", "price": 4.5, "tax": "iva23" },
+    { "name": "Postal ilustrado", "qty": 3, "price": 1.2, "tax": "iva23" }
+  ],
+  "discounts": [{ "label": "Cartão de leitor", "percent": 10 }],
+  "taxes": [
+    { "id": "iva6", "label": "IVA", "rate": 6, "included": true },
+    { "id": "iva23", "label": "IVA", "rate": 23, "included": true }
+  ],
+  "payments": [{ "method": "card", "brand": "Mastercard", "last4": "0000", "reference": "AUT 004821" }],
+  "totals": { "subtotal": 70.3, "discount": 7.03, "tax": 6.38, "total": 63.27 },
+  "code": { "type": "bars", "value": "LLP-2026-001742" },
+  "footer": {
+    "returns": "Trocas em 14 dias, com este recibo e o livro em bom estado. Papelaria só com defeito.",
+    "thanks": "Boas leituras"
+  },
+  "theme": "brutal",
+  "paper": "a4"
+}

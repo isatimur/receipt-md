@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/receipt-md/main/schema/receipt-md.schema.json",
+  "merchant": {
+    "name": "Hollis Hill Honey & Greens",
+    "tagline": "Saturday market, stall 7",
+    "address": "Example Square, Exampleville"
+  },
+  "receipt": { "number": "S7-0381", "date": "2026-04-04", "time": "10:17", "cashier": "Wes" },
+  "currency": "USD",
+  "locale": "en-US",
+  "lang": "en",
+  "items": [
+    { "name": "Heirloom tomatoes", "qty": 1.35, "unit": "lb", "price": 4 },
+    { "name": "Rainbow chard", "qty": 2, "unit": "bunch", "price": 3.5 },
+    { "name": "Wildflower honey", "note": "12 oz jar", "price": 11 },
+    { "name": "Free-range eggs", "note": "one dozen", "price": 6.5 }
+  ],
+  "payments": [{ "method": "cash", "tendered": 40 }],
+  "footer": { "note": "Return a clean jar next week for 50 cents off.", "thanks": "Thank you, neighbour!" },
+  "theme": "diner",
+  "paper": "58mm"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "receipt-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a short JSON file into beautiful receipts, from thermal slips to A4 records. Install via /plugin marketplace add isatimur/receipt-md or npx skills add isatimur/receipt-md.",
+  "plugins": [
+    {
+      "name": "receipt-md",
+      "source": "./",
+      "description": "receipt-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/receipt-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

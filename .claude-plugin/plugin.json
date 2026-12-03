@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "receipt-md",
+  "displayName": "Receipt",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into beautiful receipts, from thermal slips to A4 records. One print-ready HTML file, five themes, totals checked by the engine. Install: /plugin marketplace add isatimur/receipt-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/receipt-md/",
+  "repository": "https://github.com/isatimur/receipt-md",
+  "license": "MIT",
+  "keywords": ["receipt", "point-of-sale", "print", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

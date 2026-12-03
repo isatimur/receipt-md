@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Receipt",
+      "description": "Turn a short JSON file into beautiful receipts, from thermal slips to A4 records.",
+      "skills": ["receipt-md"]
+    }
+  ]
+}

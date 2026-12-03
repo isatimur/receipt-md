@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون ياسمين · ٢٢١٠</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&amp;family=Special+Elite&amp;family=Noto+Sans+Arabic:wght@400;700&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap">
+<style id="rc-page">@page{size:80mm 173mm;margin:0}</style>
+<style>
+:root{--page-w:80mm;--page-h:173mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d7d1;min-height:100vh;display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start;padding:44px 16px}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.rc-sheet{flex:none;width:var(--w);position:relative}
+.rc-sheet.is-thermal{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.16)) drop-shadow(0 18px 24px rgba(0,0,0,.2))}
+.rc-sheet.is-fixed{box-shadow:0 1px 2px rgba(0,0,0,.1),0 20px 44px rgba(0,0,0,.2)}
+.rc{position:relative;width:var(--w);display:flex;flex-direction:column;color:var(--ink);background:var(--paper);
+  font-size:calc(var(--fs) * var(--scale,1));line-height:1.38;overflow-wrap:anywhere;font-variant-numeric:tabular-nums lining-nums}
+.rc.is-fixed{height:var(--h);overflow:hidden}
+.rc.is-thermal{-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%;
+  mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%;
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+.rc-body{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:var(--pad)}
+.rc.is-thermal .rc-body{padding-block:calc(var(--pad) + 1.6mm)}
+.rc.is-fixed .rc-body{overflow:hidden}
+.rc-body>*+*{margin-top:var(--gap,1em)}
+.rc ul,.rc ol{list-style:none}
+.rc bdi{unicode-bidi:isolate;white-space:nowrap}
+.rc-top{display:flex;flex-direction:column;gap:var(--gap,1em)}
+.rc-head{text-align:center}
+.rc-name{font-size:1.45em;line-height:1.1;font-weight:700;overflow-wrap:anywhere}
+.rc-addr{display:block;font-style:normal}
+.rc-addr span,.rc-contact span{display:block}
+.rc-addr bdi,.rc-contact bdi{white-space:normal}
+.rc-title{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.rc-meta div{display:flex;justify-content:space-between;gap:1em}
+.rc-meta dd{text-align:end}
+.rc-th{display:none}
+.rc-line{display:grid;grid-template-columns:2em minmax(0,1fr) auto;column-gap:.7em;padding:.3em 0;align-items:baseline}
+.rc-line .q{grid-area:1/1;text-align:start}
+.rc-line .d{grid-area:1/2;min-width:0}
+.rc-line .a{grid-area:1/3;text-align:end}
+.rc-line .s{grid-area:2/2/3/4}
+.rc-line .u{display:none}
+.rc-line.measured .q{display:none}
+.rc-line .s,.rc-line .nt,.rc-line .x{font-size:.88em;opacity:.78}
+.rc-line .nt{display:block}
+.rc-line .x{grid-column:2/-1;display:flex;justify-content:space-between;gap:1em}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.row>:first-child{min-width:0}
+.rc-sums,.rc-pay,.rc-incl,.rc-taxes{display:flex;flex-direction:column;gap:.15em}
+.rc-incl{font-size:.88em;opacity:.8}
+.rc-taxes,.rc-h{display:none}
+.rc-taxes table{border-collapse:collapse;width:100%}
+.rc-taxes th,.rc-taxes td{white-space:nowrap;padding:.2em .5em;text-align:end}
+.rc-taxes th:first-child,.rc-taxes td:first-child{text-align:start;padding-inline-start:0;white-space:normal}
+.rc-taxes{min-width:0;font-size:.92em}
+.rc-bottom{display:flex;flex-direction:column;gap:var(--gap,1em)}
+.rc-end{display:flex;flex-direction:column;gap:var(--gap,1em);margin-top:auto;padding-top:var(--gap,1em)}
+.rc-foot{display:flex;flex-direction:column;gap:.5em;text-align:center}
+.rc-foot .returns,.rc-foot .note{font-size:.88em}
+.rc-code{display:flex;flex-direction:column;align-items:center;gap:.35em}
+.rc-code-svg{display:block;width:78%;height:3.6em}
+.rc-code .rc-qr{width:7em;height:7em}
+.rc-code figcaption{font-size:.8em;letter-spacing:.08em}
+.is-wide .rc-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;column-gap:2.4em}
+.is-wide .rc-head{text-align:start}
+.is-wide .rc-id{min-width:15em}
+.is-wide .rc-th{display:grid}
+.is-wide .rc-line,.is-wide .rc-th{grid-template-columns:6em minmax(0,1fr) 7.5em 8.5em}
+.is-wide .rc-line .a{grid-area:1/4}
+.is-wide .rc-line .u{display:block;grid-area:1/3;text-align:end}
+.is-wide .rc-line .s{display:none}
+.is-wide .rc-line.measured .q{display:block}
+.is-wide .rc-line .x{grid-column:2/-1}
+.is-wide .rc-th span:nth-child(n+3){text-align:end}
+.is-wide .rc-bottom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:2.4em;row-gap:var(--gap,1em);align-items:start}
+.is-wide .rc-sums,.is-wide .rc-incl{grid-column:2}
+.is-wide .rc-sums{grid-row:1}
+.is-wide .rc-incl{grid-row:2}
+.is-wide .rc-taxes{display:flex;grid-column:1;grid-row:1}
+.is-wide .rc-pay{grid-column:1;grid-row:2}
+.is-wide .rc-h{display:block}
+.is-wide .rc-end{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:3em}
+.is-wide .rc-foot{text-align:start}
+.is-thermal .s{display:block}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);overflow:hidden}
+  body{background:none;padding:0;display:block;min-height:0}
+  .rc-sheet{box-shadow:none;filter:none}
+  .rc.is-thermal{-webkit-mask:none;mask:none}
+}
+
+.theme-diner{--ink:#1c2a4d;--paper:#e3f0e8;--muted:#4a5878;--red:#c8102e;font-family:"Special Elite","Noto Sans Arabic","Noto Sans JP","Courier New",monospace;line-height:1.36}
+.theme-diner::before,.theme-diner::after{content:"";position:absolute;inset-inline:0;height:1.4em;background:repeating-conic-gradient(#c8102e 0 25%,#fff 0 50%) 0 0/1.4em 1.4em;pointer-events:none}
+.theme-diner::before{top:0}
+.theme-diner::after{bottom:0}
+.theme-diner .rc-body{padding-block:calc(var(--pad) + 1.9em)}
+.theme-diner .rc-name{font-family:"Pacifico","Noto Sans Arabic",cursive;font-weight:400;font-size:2em;line-height:1.3;color:#c8102e;text-shadow:.05em .05em 0 #fff;letter-spacing:.01em}
+.theme-diner .rc-tagline{margin-top:.3em;color:#c8102e;text-transform:uppercase;letter-spacing:.14em;font-size:.82em}
+.theme-diner .rc-addr,.theme-diner .rc-contact{margin-top:.35em;font-size:.86em}
+.theme-diner .rc-id{border-top:.14em solid #c8102e;border-bottom:.14em solid #c8102e;padding:.5em 0}
+.theme-diner .rc-title{color:#c8102e;text-transform:uppercase;letter-spacing:.16em;font-size:1.1em;margin-bottom:.35em}
+.theme-diner .rc-meta{font-size:.9em}
+.theme-diner .rc-meta dt{color:#c8102e;text-transform:uppercase;letter-spacing:.08em}
+.theme-diner .rc-th{color:#c8102e;text-transform:uppercase;letter-spacing:.1em;font-size:.82em;padding-bottom:.25em;border-bottom:.14em solid #c8102e}
+.theme-diner .rc-line{padding:.3em 0;border-bottom:.07em solid rgba(200,16,46,.45)}
+.theme-diner .rc-line .q{color:#c8102e;font-weight:400}
+.theme-diner .rc-line .d b{font-weight:400;text-transform:uppercase;letter-spacing:.02em}
+.theme-diner .rc-line .nt{font-style:normal;color:var(--muted)}
+.theme-diner .rc-line .s{color:var(--muted)}
+.theme-diner .rc-line .s::before{content:"@ "}
+.theme-diner .rc-line .x{color:#c8102e}
+.theme-diner .rc-sums{padding-top:.2em}
+.theme-diner .row>:first-child{text-transform:uppercase;letter-spacing:.06em}
+.theme-diner .row.total{margin-top:.55em;padding:.28em .6em;border:.14em solid #c8102e;font-size:1.45em;line-height:1.15;color:#c8102e;background:rgba(255,255,255,.55);box-shadow:.16em .16em 0 #c8102e}
+.theme-diner .rc-incl{color:var(--muted)}
+.theme-diner .rc-pay{border-top:.14em solid #c8102e;padding-top:.55em}
+.theme-diner .row.method{color:#c8102e}
+.theme-diner .row.method .pm{color:#1c2a4d}
+.theme-diner .row.change{font-size:1.15em}
+.theme-diner .rc-h{color:#c8102e;text-transform:uppercase;letter-spacing:.14em;font-size:.82em}
+.theme-diner .rc-taxes th{font-weight:400;text-transform:uppercase;color:#c8102e;border-bottom:.1em solid #c8102e}
+.theme-diner .rc-foot .thanks{font-family:"Pacifico","Noto Sans Arabic",cursive;font-size:1.35em;color:#c8102e;line-height:1.2}
+.theme-diner .rc-foot .returns,.theme-diner .rc-foot .note{color:var(--muted)}
+.theme-diner .rc-code{color:#1c2a4d}
+.theme-diner .rc-code figcaption{color:var(--muted)}
+.theme-diner.is-wide .rc-name{font-size:3em}
+.theme-diner.is-wide .rc-id{border-top:0;padding-top:0}
+.theme-diner.is-wide .rc-title{justify-content:flex-end;gap:1.4em}
+
+</style>
+</head>
+<body>
+<div class="rc-sheet is-thermal" style="--w:80mm"><article class="rc theme-diner is-thermal" data-w="80" style="--w:80mm;--fs:3.3mm;--pad:4mm;--gap:.85em">
+<div class="rc-body">
+<div class="rc-top"><header class="rc-head"><h1 class="rc-name" dir="auto">صالون ياسمين</h1><p class="rc-tagline" dir="auto">للشعر والعناية</p><address class="rc-addr"><span><bdi>شارع المثال ١٢</bdi></span><span><bdi>مدينة المثال</bdi></span></address><p class="rc-contact"><span><bdi>+971 4 000 0000</bdi></span><span><bdi>الرقم الضريبي 000000000000003</bdi></span></p></header><div class="rc-id"><p class="rc-title"><span class="rc-kind">إيصال</span><span class="rc-no" dir="auto">رقم ٢٢١٠</span></p><dl class="rc-meta"><div><dt>التاريخ</dt><dd dir="auto">09‏/05‏/2026</dd></div><div><dt>الوقت</dt><dd dir="auto">5:05 م</dd></div><div><dt>الطاولة</dt><dd dir="auto">كرسي 3</dd></div><div><dt>خدمكم</dt><dd dir="auto">ليلى</dd></div></dl></div></div>
+<section class="rc-items" aria-label="البند"><div class="rc-th" aria-hidden="true"><span>الكمية</span><span>البند</span><span>السعر</span><span>المبلغ</span></div><ul><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">قص وتصفيف</b></span><span class="u"><bdi>‏180.00 د.إ.‏</bdi></span><span class="a"><bdi>‏180.00 د.إ.‏</bdi></span></li><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">صبغة جذور</b><i class="nt" dir="auto">لون كستنائي</i></span><span class="u"><bdi>‏220.00 د.إ.‏</bdi></span><span class="a"><bdi>‏220.00 د.إ.‏</bdi></span></li><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">علاج الكيراتين</b></span><span class="u"><bdi>‏350.00 د.إ.‏</bdi></span><span class="a"><bdi>‏350.00 د.إ.‏</bdi></span><span class="x"><span dir="auto">عرض الصديقات 15%</span><bdi>‏‎-52.50 د.إ.‏</bdi></span></li><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">سيروم للعناية بالشعر</b></span><span class="u"><bdi>‏95.00 د.إ.‏</bdi></span><span class="a"><bdi>‏95.00 د.إ.‏</bdi></span></li></ul></section>
+<div class="rc-bottom"><section class="rc-sums"><div class="row sub"><span dir="auto">المجموع الفرعي</span><bdi>‏792.50 د.إ.‏</bdi></div><div class="row tip"><span dir="auto">إكرامية</span><bdi>‏50.00 د.إ.‏</bdi></div><div class="row total"><span dir="auto">الإجمالي</span><bdi>‏842.50 د.إ.‏</bdi></div></section><section class="rc-incl"><div class="row tax"><span dir="auto">شامل ضريبة القيمة المضافة 5%</span><bdi>‏37.74 د.إ.‏</bdi></div></section><section class="rc-taxes"><h2 class="rc-h">ملخص الضريبة</h2><table><thead><tr><th>النسبة</th><th>الصافي</th><th>ضريبة</th><th>الإجمالي</th></tr></thead><tbody><tr><td dir="auto">ضريبة القيمة المضافة 5%</td><td><bdi>‏754.76 د.إ.‏</bdi></td><td><bdi>‏37.74 د.إ.‏</bdi></td><td><bdi>‏792.50 د.إ.‏</bdi></td></tr></tbody></table></section><section class="rc-pay"><h2 class="rc-h">الدفع</h2><div class="row method"><span dir="auto">بطاقة <span class="pm">Visa <bdi dir="ltr" class="pan">•••• 0000</bdi></span></span><bdi>‏842.50 د.إ.‏</bdi></div></section></div>
+<div class="rc-end"><footer class="rc-foot"><p class="note" dir="auto">المواعيد على الرقم أعلاه. نسعد بزيارتك مرة أخرى.</p><p class="thanks" dir="auto">شكراً لزيارتكم</p></footer><figure class="rc-code" data-decorative="true"><svg class="rc-code-svg rc-qr" role="img" aria-label="رمز للزينة، غير قابل للمسح" viewBox="-2 -2 29 29" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM10 0h1v1h-1zM12 0h2v1h-2zM15 0h1v1h-1zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM15 1h2v1h-2zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h4v1h-4zM13 2h4v1h-4zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h6v1h-6zM16 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM12 4h2v1h-2zM15 4h2v1h-2zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h3v1h-3zM16 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM8 7h2v1h-2zM11 7h3v1h-3zM16 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h3v1h-3zM10 8h2v1h-2zM13 8h1v1h-1zM17 8h2v1h-2zM20 8h1v1h-1zM22 8h2v1h-2zM2 9h1v1h-1zM8 9h1v1h-1zM11 9h4v1h-4zM17 9h3v1h-3zM21 9h1v1h-1zM5 10h3v1h-3zM9 10h6v1h-6zM18 10h7v1h-7zM0 11h4v1h-4zM7 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM17 11h1v1h-1zM19 11h2v1h-2zM23 11h2v1h-2zM1 12h1v1h-1zM6 12h2v1h-2zM10 12h1v1h-1zM12 12h1v1h-1zM16 12h3v1h-3zM22 12h2v1h-2zM0 13h1v1h-1zM4 13h2v1h-2zM7 13h3v1h-3zM12 13h1v1h-1zM17 13h1v1h-1zM19 13h2v1h-2zM24 13h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM6 14h2v1h-2zM9 14h2v1h-2zM14 14h3v1h-3zM18 14h4v1h-4zM0 15h2v1h-2zM5 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM17 15h3v1h-3zM22 15h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM9 16h2v1h-2zM19 16h2v1h-2zM23 16h2v1h-2zM12 17h1v1h-1zM17 17h2v1h-2zM21 17h1v1h-1zM0 18h7v1h-7zM8 18h3v1h-3zM12 18h1v1h-1zM16 18h1v1h-1zM19 18h1v1h-1zM21 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h2v1h-2zM11 19h2v1h-2zM18 19h2v1h-2zM21 19h1v1h-1zM23 19h1v1h-1zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h2v1h-2zM12 20h3v1h-3zM16 20h3v1h-3zM20 20h2v1h-2zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM10 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM21 21h2v1h-2zM24 21h1v1h-1zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM9 22h2v1h-2zM16 22h2v1h-2zM21 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM15 23h4v1h-4zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h4v1h-4zM18 24h3v1h-3zM23 24h2v1h-2z" fill="currentColor"/></svg><figcaption dir="ltr">YS-2210</figcaption></figure></div>
+</div>
+</article></div>
+<script>(function(){var MM=25.4/96,root=document.documentElement;
+function fit(){var bad=0;document.querySelectorAll('.rc.is-fixed').forEach(function(c){var b=c.querySelector('.rc-body'),s=1;c.style.setProperty('--scale','1');while(b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b.scrollHeight>b.clientHeight+1)bad++;});
+var all=document.querySelectorAll('.rc');if(all.length===1&&all[0].classList.contains('is-thermal')){var c=all[0],h=Math.ceil(c.offsetHeight*MM)+1;c.setAttribute('data-scale','1');c.setAttribute('data-height',String(h));root.style.setProperty('--page-h',h+'mm');document.getElementById('rc-page').textContent='@page{size:'+c.getAttribute('data-w')+'mm '+h+'mm;margin:0}';}
+root.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

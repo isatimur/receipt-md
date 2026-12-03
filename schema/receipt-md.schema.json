@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/receipt-md/main/schema/receipt-md.schema.json",
+  "title": "Receipt",
+  "description": "One receipt: the merchant, the items, the tax, the payments. The engine computes every total and checks any total you give.",
+  "type": "object",
+  "required": ["merchant", "receipt", "currency", "items", "payments"],
+  "additionalProperties": false,
+  "$defs": {
+    "money": { "type": "number", "minimum": 0, "description": "An amount in major units, such as 4.5 for 4.50. No more decimals than the currency has." },
+    "percent": { "type": "number", "minimum": 0, "maximum": 100 },
+    "adjust": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "A discount: give exactly one of percent or amount.",
+      "properties": {
+        "label": { "type": "string", "maxLength": 60 },
+        "percent": { "$ref": "#/$defs/percent" },
+        "amount": { "$ref": "#/$defs/money" }
+      },
+      "oneOf": [{ "required": ["percent"] }, { "required": ["amount"] }]
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "merchant": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "tagline": { "type": "string", "maxLength": 80 },
+        "address": {
+          "description": "Text, or a list of lines (at most 6, each at most 80 characters).",
+          "oneOf": [{ "type": "string", "maxLength": 80 }, { "type": "array", "maxItems": 6, "items": { "type": "string", "maxLength": 80 } }]
+        },
+        "phone": { "type": "string", "maxLength": 60 },
+        "email": { "type": "string", "maxLength": 60 },
+        "web": { "type": "string", "maxLength": 60 },
+        "taxId": { "type": "string", "maxLength": 60 }
+      }
+    },
+    "receipt": {
+      "type": "object",
+      "required": ["date"],
+      "additionalProperties": false,
+      "properties": {
+        "number": { "type": "string", "maxLength": 40 },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "YYYY-MM-DD." },
+        "time": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$", "description": "24-hour HH:MM." },
+        "cashier": { "type": "string", "maxLength": 40 },
+        "register": { "type": "string", "maxLength": 40 },
+        "table": { "type": "string", "maxLength": 40 },
+        "order": { "type": "string", "maxLength": 40 }
+      }
+    },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217 code such as GBP, EUR, USD, AED or JPY." },
+    "locale": { "type": "string", "description": "BCP 47 tag that sets number and date formats, such as en-GB, pt-PT or de-CH. Defaults to lang." },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "Language of the fixed words. Built in: en, pt, es, fr, de, ar. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 80,
+      "items": {
+        "type": "object",
+        "required": ["name", "price"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "qty": { "type": "number", "exclusiveMinimum": 0, "maximum": 9999, "default": 1, "description": "At most 3 decimals, for weights." },
+          "unit": { "type": "string", "maxLength": 12, "description": "What qty measures, such as kg or lb." },
+          "price": { "$ref": "#/$defs/money", "description": "The price of one unit." },
+          "note": { "type": "string", "maxLength": 120 },
+          "discount": { "$ref": "#/$defs/adjust" },
+          "tax": { "description": "A tax id, a list of ids, or \"none\". Default: every tax applies.", "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }] }
+        }
+      }
+    },
+    "discounts": {
+      "type": "array",
+      "maxItems": 6,
+      "description": "Order discounts, each taken from the subtotal.",
+      "items": { "allOf": [{ "$ref": "#/$defs/adjust" }, { "required": ["label"] }] }
+    },
+    "taxes": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["label", "rate"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "maxLength": 20, "description": "Used by items[].tax. Defaults to the label." },
+          "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "rate": { "$ref": "#/$defs/percent" },
+          "included": { "type": "boolean", "default": true, "description": "true: the price already holds the tax. false: the tax is added on top." }
+        }
+      }
+    },
+    "tip": {
+      "description": "A plain amount, or { percent } of the subtotal after discounts, or { amount }.",
+      "oneOf": [
+        { "$ref": "#/$defs/money" },
+        { "type": "object", "additionalProperties": false, "properties": { "percent": { "$ref": "#/$defs/percent" }, "amount": { "$ref": "#/$defs/money" } }, "oneOf": [{ "required": ["percent"] }, { "required": ["amount"] }] }
+      ]
+    },
+    "payments": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["method"],
+        "additionalProperties": false,
+        "properties": {
+          "method": { "enum": ["card", "cash", "wallet", "gift-card", "transfer", "other"] },
+          "amount": { "$ref": "#/$defs/money", "description": "Leave out on one payment: it takes what the others leave." },
+          "tendered": { "$ref": "#/$defs/money", "description": "Cash only: the cash handed over. The engine works out the change." },
+          "brand": { "type": "string", "maxLength": 24 },
+          "last4": { "type": "string", "pattern": "^\\d{4}$", "description": "Cards only: the last four digits, never the full number." },
+          "label": { "type": "string", "maxLength": 60 },
+          "reference": { "type": "string", "maxLength": 40 }
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Optional figures you already have. The engine checks each one and fails when it differs from its own result.",
+      "properties": {
+        "subtotal": { "$ref": "#/$defs/money" },
+        "discount": { "$ref": "#/$defs/money" },
+        "tax": { "$ref": "#/$defs/money" },
+        "tip": { "$ref": "#/$defs/money" },
+        "total": { "$ref": "#/$defs/money" },
+        "paid": { "$ref": "#/$defs/money" },
+        "change": { "$ref": "#/$defs/money" }
+      }
+    },
+    "code": {
+      "type": "object",
+      "required": ["type", "value"],
+      "additionalProperties": false,
+      "description": "A decorative code drawn in SVG. It looks like a barcode or QR code but no scanner reads it.",
+      "properties": {
+        "type": { "enum": ["bars", "qr"] },
+        "value": { "type": "string", "minLength": 1, "maxLength": 40 }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "returns": { "type": "string", "maxLength": 400 },
+        "note": { "type": "string", "maxLength": 200 },
+        "thanks": { "type": "string", "maxLength": 120 }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "maxLength": 40 },
+      "description": "Override any fixed word, or translate them all. Keys: receipt, no, date, time, cashier, register, table, order, qty, item, price, amount, subtotal, discount, tax, tip, total, paid, change, tendered, incl, taxId, payment, net, gross, rate, taxSummary, card, cash, wallet, giftCard, transfer, other, ref, decorative."
+    },
+    "theme": { "enum": ["thermal", "cafe", "luxe", "brutal", "diner"], "default": "thermal" },
+    "paper": { "enum": ["58mm", "80mm", "a5", "a4", "letter"], "default": "80mm" }
+  }
+}

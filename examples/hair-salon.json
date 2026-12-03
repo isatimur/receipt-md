@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/receipt-md/main/schema/receipt-md.schema.json",
+  "merchant": {
+    "name": "صالون ياسمين",
+    "tagline": "للشعر والعناية",
+    "address": ["شارع المثال ١٢", "مدينة المثال"],
+    "phone": "+971 4 000 0000",
+    "taxId": "000000000000003"
+  },
+  "receipt": { "number": "٢٢١٠", "date": "2026-05-09", "time": "17:05", "cashier": "ليلى", "table": "كرسي 3" },
+  "currency": "AED",
+  "locale": "ar-AE",
+  "lang": "ar",
+  "items": [
+    { "name": "قص وتصفيف", "price": 180 },
+    { "name": "صبغة جذور", "note": "لون كستنائي", "price": 220 },
+    { "name": "علاج الكيراتين", "price": 350, "discount": { "label": "عرض الصديقات", "percent": 15 } },
+    { "name": "سيروم للعناية بالشعر", "price": 95 }
+  ],
+  "taxes": [{ "label": "ضريبة القيمة المضافة", "rate": 5, "included": true }],
+  "tip": { "amount": 50 },
+  "payments": [{ "method": "card", "brand": "Visa", "last4": "0000" }],
+  "code": { "type": "qr", "value": "YS-2210" },
+  "footer": { "note": "المواعيد على الرقم أعلاه. نسعد بزيارتك مرة أخرى.", "thanks": "شكراً لزيارتكم" },
+  "theme": "luxe",
+  "paper": "80mm"
+}

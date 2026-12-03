@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/receipt-md/main/schema/receipt-md.schema.json",
+  "merchant": {
+    "name": "Little Wren Coffee",
+    "tagline": "Small batch. Slow mornings.",
+    "address": ["14 Example Lane", "Exampleton EX1 0AA"],
+    "phone": "07700 900123",
+    "web": "littlewren.example.com"
+  },
+  "receipt": { "number": "000417", "date": "2026-03-14", "time": "09:41", "cashier": "Priya", "register": "1", "order": "A17" },
+  "currency": "GBP",
+  "locale": "en-GB",
+  "lang": "en",
+  "items": [
+    { "name": "Flat white", "qty": 2, "price": 3.4, "note": "oat milk", "discount": { "label": "Own cup", "amount": 0.5 } },
+    { "name": "Almond croissant", "price": 3.6 },
+    { "name": "Cold brew, large", "price": 4.5 }
+  ],
+  "taxes": [{ "label": "VAT", "rate": 20, "included": true }],
+  "tip": { "percent": 10 },
+  "payments": [{ "method": "card", "brand": "Visa", "last4": "0000" }],
+  "totals": { "subtotal": 14.4, "tax": 2.4, "tip": 1.44, "total": 15.84 },
+  "code": { "type": "qr", "value": "LW-000417" },
+  "footer": { "note": "Bring your own cup and save 50p on any drink.", "thanks": "See you tomorrow" },
+  "theme": "cafe",
+  "paper": "80mm"
+}

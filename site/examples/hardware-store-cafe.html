@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birchfield Hardware &amp; Supply · 00093-4471</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&amp;family=Kalam:wght@300;400;700&amp;family=Noto+Sans+Arabic:wght@400;700&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap">
+<style id="rc-page">@page{size:80mm 190mm;margin:0}</style>
+<style>
+:root{--page-w:80mm;--page-h:190mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d7d1;min-height:100vh;display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start;padding:44px 16px}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.rc-sheet{flex:none;width:var(--w);position:relative}
+.rc-sheet.is-thermal{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.16)) drop-shadow(0 18px 24px rgba(0,0,0,.2))}
+.rc-sheet.is-fixed{box-shadow:0 1px 2px rgba(0,0,0,.1),0 20px 44px rgba(0,0,0,.2)}
+.rc{position:relative;width:var(--w);display:flex;flex-direction:column;color:var(--ink);background:var(--paper);
+  font-size:calc(var(--fs) * var(--scale,1));line-height:1.38;overflow-wrap:anywhere;font-variant-numeric:tabular-nums lining-nums}
+.rc.is-fixed{height:var(--h);overflow:hidden}
+.rc.is-thermal{-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%;
+  mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/.95em 100%;
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+.rc-body{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:var(--pad)}
+.rc.is-thermal .rc-body{padding-block:calc(var(--pad) + 1.6mm)}
+.rc.is-fixed .rc-body{overflow:hidden}
+.rc-body>*+*{margin-top:var(--gap,1em)}
+.rc ul,.rc ol{list-style:none}
+.rc bdi{unicode-bidi:isolate;white-space:nowrap}
+.rc-top{display:flex;flex-direction:column;gap:var(--gap,1em)}
+.rc-head{text-align:center}
+.rc-name{font-size:1.45em;line-height:1.1;font-weight:700;overflow-wrap:anywhere}
+.rc-addr{display:block;font-style:normal}
+.rc-addr span,.rc-contact span{display:block}
+.rc-addr bdi,.rc-contact bdi{white-space:normal}
+.rc-title{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.rc-meta div{display:flex;justify-content:space-between;gap:1em}
+.rc-meta dd{text-align:end}
+.rc-th{display:none}
+.rc-line{display:grid;grid-template-columns:2em minmax(0,1fr) auto;column-gap:.7em;padding:.3em 0;align-items:baseline}
+.rc-line .q{grid-area:1/1;text-align:start}
+.rc-line .d{grid-area:1/2;min-width:0}
+.rc-line .a{grid-area:1/3;text-align:end}
+.rc-line .s{grid-area:2/2/3/4}
+.rc-line .u{display:none}
+.rc-line.measured .q{display:none}
+.rc-line .s,.rc-line .nt,.rc-line .x{font-size:.88em;opacity:.78}
+.rc-line .nt{display:block}
+.rc-line .x{grid-column:2/-1;display:flex;justify-content:space-between;gap:1em}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.row>:first-child{min-width:0}
+.rc-sums,.rc-pay,.rc-incl,.rc-taxes{display:flex;flex-direction:column;gap:.15em}
+.rc-incl{font-size:.88em;opacity:.8}
+.rc-taxes,.rc-h{display:none}
+.rc-taxes table{border-collapse:collapse;width:100%}
+.rc-taxes th,.rc-taxes td{white-space:nowrap;padding:.2em .5em;text-align:end}
+.rc-taxes th:first-child,.rc-taxes td:first-child{text-align:start;padding-inline-start:0;white-space:normal}
+.rc-taxes{min-width:0;font-size:.92em}
+.rc-bottom{display:flex;flex-direction:column;gap:var(--gap,1em)}
+.rc-end{display:flex;flex-direction:column;gap:var(--gap,1em);margin-top:auto;padding-top:var(--gap,1em)}
+.rc-foot{display:flex;flex-direction:column;gap:.5em;text-align:center}
+.rc-foot .returns,.rc-foot .note{font-size:.88em}
+.rc-code{display:flex;flex-direction:column;align-items:center;gap:.35em}
+.rc-code-svg{display:block;width:78%;height:3.6em}
+.rc-code .rc-qr{width:7em;height:7em}
+.rc-code figcaption{font-size:.8em;letter-spacing:.08em}
+.is-wide .rc-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;column-gap:2.4em}
+.is-wide .rc-head{text-align:start}
+.is-wide .rc-id{min-width:15em}
+.is-wide .rc-th{display:grid}
+.is-wide .rc-line,.is-wide .rc-th{grid-template-columns:6em minmax(0,1fr) 7.5em 8.5em}
+.is-wide .rc-line .a{grid-area:1/4}
+.is-wide .rc-line .u{display:block;grid-area:1/3;text-align:end}
+.is-wide .rc-line .s{display:none}
+.is-wide .rc-line.measured .q{display:block}
+.is-wide .rc-line .x{grid-column:2/-1}
+.is-wide .rc-th span:nth-child(n+3){text-align:end}
+.is-wide .rc-bottom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:2.4em;row-gap:var(--gap,1em);align-items:start}
+.is-wide .rc-sums,.is-wide .rc-incl{grid-column:2}
+.is-wide .rc-sums{grid-row:1}
+.is-wide .rc-incl{grid-row:2}
+.is-wide .rc-taxes{display:flex;grid-column:1;grid-row:1}
+.is-wide .rc-pay{grid-column:1;grid-row:2}
+.is-wide .rc-h{display:block}
+.is-wide .rc-end{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:3em}
+.is-wide .rc-foot{text-align:start}
+.is-thermal .s{display:block}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);overflow:hidden}
+  body{background:none;padding:0;display:block;min-height:0}
+  .rc-sheet{box-shadow:none;filter:none}
+  .rc.is-thermal{-webkit-mask:none;mask:none}
+}
+
+.theme-cafe{--ink:#f3eee3;--paper:#2a2623;--muted:rgba(243,238,227,.68);font-family:"Kalam","Noto Sans Arabic","Noto Sans JP","Segoe Print",cursive;
+  background-image:radial-gradient(120% 60% at 15% 0%,rgba(255,255,255,.075),transparent 62%),radial-gradient(90% 50% at 95% 100%,rgba(255,255,255,.06),transparent 62%),radial-gradient(60% 40% at 50% 55%,rgba(255,255,255,.025),transparent 70%)}
+.theme-cafe::before{content:"";position:absolute;inset:1.7mm;border:.13em solid rgba(243,238,227,.5);border-radius:.55em .35em .6em .4em/.4em .6em .35em .55em;pointer-events:none}
+.theme-cafe .rc-body{padding-block:calc(var(--pad) + 1.2mm)}
+.theme-cafe .rc-name{font-family:"Caveat Brush","Kalam",cursive;font-weight:400;font-size:2.35em;line-height:1;color:#f4cf7a;letter-spacing:.01em;text-decoration:underline wavy #f2a58f;text-decoration-thickness:.05em;text-underline-offset:.16em}
+.theme-cafe .rc-tagline{margin-top:.5em;font-size:1.05em;color:#b6dcc6;font-weight:300}
+.theme-cafe .rc-addr,.theme-cafe .rc-contact{margin-top:.35em;font-size:.88em;color:var(--muted);font-weight:300}
+.theme-cafe .rc-title{font-family:"Caveat Brush","Kalam",cursive;font-size:1.45em;color:#f2a58f;line-height:1;padding-bottom:.25em;border-bottom:.1em dashed rgba(243,238,227,.45);margin-bottom:.4em}
+.theme-cafe .rc-meta{font-size:.92em}
+.theme-cafe .rc-meta dt{color:var(--muted)}
+.theme-cafe .rc-th{font-family:"Caveat Brush","Kalam",cursive;color:#b6dcc6;font-size:1.1em;padding-bottom:.2em;border-bottom:.1em solid rgba(243,238,227,.55)}
+.theme-cafe .rc-line{padding:.34em 0;border-bottom:.08em dotted rgba(243,238,227,.34)}
+.theme-cafe .rc-line:last-child{border-bottom:0}
+.theme-cafe .rc-line .q{color:#f4cf7a;font-weight:700}
+.theme-cafe .rc-line .d b{font-weight:700;font-size:1.06em}
+.theme-cafe .rc-line .nt{font-style:normal;color:#b6dcc6;font-weight:300}
+.theme-cafe .rc-line .s{color:var(--muted)}
+.theme-cafe .rc-line .s::before{content:"@ "}
+.theme-cafe .rc-line .x{color:#f2a58f}
+.theme-cafe .row>:first-child{display:flex;flex:1;gap:.4em;align-items:baseline}
+.theme-cafe .row>:first-child::after{content:"";flex:1;border-bottom:.09em dotted rgba(243,238,227,.45);transform:translateY(-.25em)}
+.theme-cafe .row.disc{color:#f2a58f}
+.theme-cafe .row.total{margin-top:.7em;padding:.1em .15em;font-family:"Caveat Brush","Kalam",cursive;font-size:2.05em;line-height:1.1;color:#f4cf7a}
+.theme-cafe .row.total>:first-child::after{display:none}
+.theme-cafe .row.total>:first-child{flex:none}
+.theme-cafe .rc-sums{position:relative}
+.theme-cafe .row.total{border:.07em solid #f4cf7a;border-radius:.55em .4em .6em .35em/.4em .6em .35em .55em;padding:.12em .5em}
+.theme-cafe .rc-incl{color:var(--muted)}
+.theme-cafe .row.method{color:#b6dcc6;font-weight:700}
+.theme-cafe .row.method .pm{color:var(--ink);font-weight:400}
+.theme-cafe .row.change{color:#f4cf7a;font-weight:700}
+.theme-cafe .rc-h{font-family:"Caveat Brush","Kalam",cursive;font-size:1.3em;color:#f2a58f;line-height:1.1}
+.theme-cafe .rc-taxes th{font-weight:400;color:#b6dcc6;border-bottom:.08em dotted rgba(243,238,227,.45)}
+.theme-cafe .rc-foot .returns,.theme-cafe .rc-foot .note{color:var(--muted);font-weight:300}
+.theme-cafe .rc-foot .thanks{font-family:"Caveat Brush","Kalam",cursive;font-size:1.55em;line-height:1.1;color:#f2a58f}
+.theme-cafe .rc-code{color:#f3eee3;opacity:.92}
+.theme-cafe .rc-code figcaption{color:var(--muted)}
+.theme-cafe.is-wide .rc-name{font-size:3em}
+.theme-cafe.is-wide .rc-title{justify-content:flex-end;gap:1.2em}
+
+</style>
+</head>
+<body>
+<div class="rc-sheet is-thermal" style="--w:80mm"><article class="rc theme-cafe is-thermal" data-w="80" style="--w:80mm;--fs:3.3mm;--pad:4mm;--gap:.85em">
+<div class="rc-body">
+<div class="rc-top"><header class="rc-head"><h1 class="rc-name" dir="auto">Birchfield Hardware &amp; Supply</h1><p class="rc-tagline" dir="auto">Since the day we opened</p><address class="rc-addr"><span><bdi>200 Example Avenue</bdi></span><span><bdi>Exampleton, EX 00000</bdi></span></address><p class="rc-contact"><span><bdi>555-0142</bdi></span><span><bdi>birchfield.example.com</bdi></span></p></header><div class="rc-id"><p class="rc-title"><span class="rc-kind">Receipt</span><span class="rc-no" dir="auto">No. 00093-4471</span></p><dl class="rc-meta"><div><dt>Date</dt><dd dir="auto">Jun 20, 2026</dd></div><div><dt>Time</dt><dd dir="auto">1:08 PM</dd></div><div><dt>Served by</dt><dd dir="auto">Marcus</dd></div><div><dt>Till</dt><dd dir="auto">3</dd></div></dl></div></div>
+<section class="rc-items" aria-label="Item"><div class="rc-th" aria-hidden="true"><span>Qty</span><span>Item</span><span>Price</span><span>Amount</span></div><ul><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">Cordless drill driver, 18V</b></span><span class="u"><bdi>$79.00</bdi></span><span class="a"><bdi>$79.00</bdi></span><span class="x"><span dir="auto">Spring sale 15%</span><bdi>-$11.85</bdi></span></li><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">Drill bit set, 29 pieces</b></span><span class="u"><bdi>$19.99</bdi></span><span class="a"><bdi>$19.99</bdi></span></li><li class="rc-line"><span class="q"><bdi>3</bdi></span><span class="d"><b dir="auto">Wood screws #8 x 2 in, box of 100</b></span><span class="u"><bdi>$6.49</bdi></span><span class="a"><bdi>$19.47</bdi></span><span class="s"><bdi>3</bdi> × <bdi>$6.49</bdi></span></li><li class="rc-line"><span class="q"><bdi>2</bdi></span><span class="d"><b dir="auto">Painter&#39;s tape, 1.4 in</b></span><span class="u"><bdi>$5.25</bdi></span><span class="a"><bdi>$10.50</bdi></span><span class="s"><bdi>2</bdi> × <bdi>$5.25</bdi></span></li><li class="rc-line"><span class="q"><bdi>1</bdi></span><span class="d"><b dir="auto">Garden hose, 50 ft</b></span><span class="u"><bdi>$34.99</bdi></span><span class="a"><bdi>$34.99</bdi></span></li></ul></section>
+<div class="rc-bottom"><section class="rc-sums"><div class="row sub"><span dir="auto">Subtotal</span><bdi>$152.10</bdi></div><div class="row disc"><span dir="auto">Trade account 5%</span><bdi>-$7.61</bdi></div><div class="row tax"><span dir="auto">Sales tax 8.25%</span><bdi>$11.92</bdi></div><div class="row total"><span dir="auto">Total</span><bdi>$156.41</bdi></div></section><section class="rc-taxes"><h2 class="rc-h">Tax summary</h2><table><thead><tr><th>Rate</th><th>Net</th><th>Tax</th><th>Gross</th></tr></thead><tbody><tr><td dir="auto">Sales tax 8.25%</td><td><bdi>$144.49</bdi></td><td><bdi>$11.92</bdi></td><td><bdi>$156.41</bdi></td></tr></tbody></table></section><section class="rc-pay"><h2 class="rc-h">Payment</h2><div class="row method"><span dir="auto">Gift card</span><bdi>$20.00</bdi></div><div class="row method"><span dir="auto">Card <span class="pm">Mastercard <bdi dir="ltr" class="pan">•••• 0000</bdi></span></span><bdi>$136.41</bdi></div><div class="row ref"><span dir="auto">Ref.</span><bdi dir="auto">AUTH 118820</bdi></div></section></div>
+<div class="rc-end"><footer class="rc-foot"><p class="returns" dir="auto">Returns within 30 days with this receipt. Opened power tools may be exchanged, not refunded.</p><p class="thanks" dir="auto">Thanks for building with us</p></footer><figure class="rc-code" data-decorative="true"><svg class="rc-code-svg" role="img" aria-label="Decorative code, not scannable" viewBox="0 0 96 40" preserveAspectRatio="none" shape-rendering="crispEdges"><path d="M0 0h1v40h-1zM2 0h1v40h-1zM6 0h3v40h-3zM11 0h1v40h-1zM13 0h1v40h-1zM17 0h2v40h-2zM21 0h2v40h-2zM25 0h1v40h-1zM29 0h3v40h-3zM34 0h1v40h-1zM37 0h2v40h-2zM40 0h1v40h-1zM45 0h4v40h-4zM50 0h4v40h-4zM55 0h2v40h-2zM59 0h2v40h-2zM62 0h3v40h-3zM66 0h2v40h-2zM72 0h2v40h-2zM78 0h1v40h-1zM81 0h2v40h-2zM87 0h2v40h-2zM93 0h1v40h-1zM95 0h1v40h-1z" fill="currentColor"/></svg><figcaption dir="ltr">BHS-4471-0093</figcaption></figure></div>
+</div>
+</article></div>
+<script>(function(){var MM=25.4/96,root=document.documentElement;
+function fit(){var bad=0;document.querySelectorAll('.rc.is-fixed').forEach(function(c){var b=c.querySelector('.rc-body'),s=1;c.style.setProperty('--scale','1');while(b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b.scrollHeight>b.clientHeight+1)bad++;});
+var all=document.querySelectorAll('.rc');if(all.length===1&&all[0].classList.contains('is-thermal')){var c=all[0],h=Math.ceil(c.offsetHeight*MM)+1;c.setAttribute('data-scale','1');c.setAttribute('data-height',String(h));root.style.setProperty('--page-h',h+'mm');document.getElementById('rc-page').textContent='@page{size:'+c.getAttribute('data-w')+'mm '+h+'mm;margin:0}';}
+root.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

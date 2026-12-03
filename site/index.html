@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipt · Turn a short JSON file into beautiful receipts, from thermal slips to A4 records.</title>
+<meta name="description" content="Turn a short JSON file into beautiful receipts, from thermal slips to A4 records. An open-source agent skill and zero-dependency Node CLI that counts the totals and checks them.">
+<link rel="canonical" href="https://isatimur.github.io/receipt-md/">
+<meta name="theme-color" content="#111316">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Receipt">
+<meta property="og:description" content="Turn a short JSON file into beautiful receipts, from thermal slips to A4 records.">
+<meta property="og:url" content="https://isatimur.github.io/receipt-md/">
+<meta property="og:image" content="https://isatimur.github.io/receipt-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Receipt: three rendered receipts, a cafe chalkboard slip, a retro diner check and a boutique card, beside the line Turn a short JSON file into beautiful receipts.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="receipt-md home">receipt-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/receipt-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Receipt · open-source agent skill</p>
+        <h1>Turn a short JSON file into <em>beautiful receipts</em>, from thermal slips to A4 records.</h1>
+        <p class="lede">Tell your coding agent what was sold. It writes a small JSON file. The engine counts the tax, the tip and the change, checks every total, and prints a page you can share.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/receipt-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/receipt-md render sale.json</code></p>
+      </div>
+      <div class="fan">
+        <a class="f1" href="examples/market-stall-diner.html"><img src="shots/market-stall.png" width="520" height="1250" alt="A retro diner guest check on a 58 mm roll: red script name, mint paper, checker bands, weighed vegetables and cash change"></a>
+        <a class="f2" href="examples/cafe-corner-cafe.html"><img src="shots/cafe-corner.png" width="640" height="1584" alt="A cafe receipt on a chalkboard: yellow hand-lettered name, dotted leaders, a circled total and a QR-style code"></a>
+        <a class="f3" href="examples/hair-salon-luxe.html"><img src="shots/hair-salon.png" width="640" height="1793" alt="A hair salon receipt in Arabic, set right to left in a gold and black boutique style"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="formats" aria-labelledby="formats-title">
+    <div class="wrap">
+      <p class="eyebrow">Paper</p>
+      <h2 id="formats-title">One receipt, every size.</h2>
+      <p class="section-lede">Thermal rolls grow to fit the content. Fixed pages shrink the text until it fits. Everything prints on one page.</p>
+      <div class="format-row">
+        <figure><img src="shots/format-58mm.png" width="520" height="1866" loading="lazy" alt="The same hardware store receipt on a 58 mm thermal roll"><figcaption><b>58 mm</b>thermal roll</figcaption></figure>
+        <figure><img src="shots/format-80mm.png" width="640" height="1782" loading="lazy" alt="The same hardware store receipt on an 80 mm thermal roll"><figcaption><b>80 mm</b>thermal roll</figcaption></figure>
+        <figure><img src="shots/format-a5.png" width="900" height="1277" loading="lazy" alt="The same hardware store receipt on an A5 page, with a tax summary table"><figcaption><b>A5</b>with a tax summary</figcaption></figure>
+      </div>
+      <p class="format-also">A4 and US Letter work too. The wide pages add a table header, a tax summary and a side-by-side layout.</p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three steps. No sums by hand.</h2>
+      <ol class="steps">
+        <li><h3>Ask your agent</h3><p>Say what was sold, what it cost, and how it was paid. The agent asks only for what is missing.</p></li>
+        <li><h3>The engine counts</h3><p>It works out the totals itself. If a total you gave does not match, it stops and tells you which figure is wrong.</p></li>
+        <li><h3>Pick a theme, print</h3><p>See your receipt in several themes side by side. Pick one. Open the file, print it, or save it as PDF.</p></li>
+      </ol>
+      <blockquote class="ask">“Make a receipt for two flat whites, a croissant and a cold brew. Visa card, ten percent tip. 80 mm.”</blockquote>
+    </div>
+  </section>
+
+  <section class="themes-band" id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="eyebrow">Themes</p>
+      <h2 id="themes-title">Five looks. Five typefaces.</h2>
+      <p class="section-lede">Each theme has its own type and layout, not just a new colour. Every image is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a class="shot" href="examples/hardware-store-thermal.html"><img src="shots/hardware-store.png" width="640" height="1782" loading="lazy" alt="Classic thermal theme: monospace type, dashed rules and a heavy total on grey-white paper"></a>
+          <figcaption><b>thermal</b>The till slip everyone knows. Monospace, dashed rules, a loud total.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/cafe-corner-cafe.html"><img src="shots/cafe-corner.png" width="640" height="1584" loading="lazy" alt="Cafe theme: warm charcoal chalkboard with hand-lettered yellow and coral type"></a>
+          <figcaption><b>cafe</b>A chalkboard by the till. Hand-lettered type, a circled total.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/hair-salon-luxe.html"><img src="shots/hair-salon.png" width="640" height="1793" loading="lazy" alt="Luxe theme: Cormorant serif on bone paper with gold hairlines and a double frame"></a>
+          <figcaption><b>luxe</b>A boutique card. Serif small caps, gold hairlines.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/bookshop-brutal.html"><img src="shots/bookshop.png" width="960" height="1358" loading="lazy" alt="Brutalist mono theme on A4: black boxes, a hazard stripe and an inverted total"></a>
+          <figcaption><b>brutal</b>Black on white, heavy boxes, an inverted total.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/market-stall-diner.html"><img src="shots/market-stall.png" width="520" height="1250" loading="lazy" alt="Retro diner theme: red script, navy typewriter text, checker bands on mint stock"></a>
+          <figcaption><b>diner</b>A roadside guest check. Red script, checker bands.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="maths-title">
+    <div class="wrap">
+      <p class="eyebrow">The maths</p>
+      <h2 id="maths-title">The engine counts. Then it checks.</h2>
+      <p class="section-lede">Money runs in whole pence, cents and fils, so sums are exact. Give it a total you already have and it will confirm it or refuse it.</p>
+      <div class="maths-grid">
+        <ul class="facts">
+          <li><b>Tax inside or on top.</b> VAT that sits in the price, or sales tax added at the till. Pick a rate per item, or none.</li>
+          <li><b>Discounts and tips.</b> Per item or per order. A tip can be a percentage or an amount.</li>
+          <li><b>Cash, cards and splits.</b> Cards show only the last four digits, like •••• 0000. Cash shows the change.</li>
+          <li><b>Any currency and locale.</b> Pounds, euros, dirhams, yen. Numbers and dates follow the locale, and Arabic runs right to left.</li>
+          <li><b>Honest codes.</b> The barcode and QR-style code are decorative. No scanner reads them, and the docs say so.</li>
+        </ul>
+        <div>
+<pre class="term"><span class="p">$</span> npx github:isatimur/receipt-md validate sale.json
+<span class="bad">error: sale.json: 1 problem
+  - "totals.total" says 16.84 but the receipt
+    works out to 15.84. Fix the figure, or
+    remove it and let the engine compute it.</span></pre>
+<pre class="term"><span class="p">$</span> npx github:isatimur/receipt-md totals sale.json
+<span class="dim">items       3</span>
+subtotal    £14.40
+tax         £2.40  VAT 20% (included)
+tip         £1.44
+total       <span class="ok">£15.84</span>
+paid        £15.84</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="themes-band" id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="eyebrow">Examples</p>
+      <h2 id="examples-title">Five made-up shops.</h2>
+      <p class="section-lede">Every business, name and number here is invented. Each file is in the <a href="https://github.com/isatimur/receipt-md/tree/main/examples">examples folder</a>.</p>
+      <ul class="examples">
+        <li><h3>Little Wren Coffee</h3><p>A cafe. VAT inside the price, an own-cup discount, a tip, a card.</p><span class="meta">GBP · 80 mm · <a class="view" href="examples/cafe-corner-cafe.html">view</a></span></li>
+        <li><h3>Livraria Lanterna &amp; Pena</h3><p>A bookshop in Portuguese. Two VAT rates, a reader's-card discount, an A4 record.</p><span class="meta">EUR · A4 · <a class="view" href="examples/bookshop-brutal.html">view</a></span></li>
+        <li><h3>Hollis Hill Honey &amp; Greens</h3><p>A market stall. Goods sold by weight, cash handed over, change given.</p><span class="meta">USD · 58 mm · <a class="view" href="examples/market-stall-diner.html">view</a></span></li>
+        <li><h3>صالون ياسمين</h3><p>A hair salon, in Arabic and right to left. Item discount, VAT, a tip.</p><span class="meta">AED · 80 mm · <a class="view" href="examples/hair-salon-luxe.html">view</a></span></li>
+        <li><h3>Birchfield Hardware &amp; Supply</h3><p>A hardware store. Sales tax on top, a trade discount, a gift card plus a card.</p><span class="meta">USD · 80 mm · <a class="view" href="examples/hardware-store-thermal.html">view</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="eyebrow">Install</p>
+      <h2 id="install-title">Add it to your agent.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/receipt-md
+/plugin install receipt-md@receipt-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/receipt-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/receipt-md render sale.json --out sale.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export needs Playwright, and the engine says so if it is missing.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">receipt-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/receipt-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

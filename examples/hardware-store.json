@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/receipt-md/main/schema/receipt-md.schema.json",
+  "merchant": {
+    "name": "Birchfield Hardware & Supply",
+    "tagline": "Since the day we opened",
+    "address": ["200 Example Avenue", "Exampleton, EX 00000"],
+    "phone": "555-0142",
+    "web": "birchfield.example.com"
+  },
+  "receipt": { "number": "00093-4471", "date": "2026-06-20", "time": "13:08", "cashier": "Marcus", "register": "3" },
+  "currency": "USD",
+  "locale": "en-US",
+  "lang": "en",
+  "items": [
+    { "name": "Cordless drill driver, 18V", "price": 79, "discount": { "label": "Spring sale", "percent": 15 } },
+    { "name": "Drill bit set, 29 pieces", "price": 19.99 },
+    { "name": "Wood screws #8 x 2 in, box of 100", "qty": 3, "price": 6.49 },
+    { "name": "Painter's tape, 1.4 in", "qty": 2, "price": 5.25 },
+    { "name": "Garden hose, 50 ft", "price": 34.99 }
+  ],
+  "discounts": [{ "label": "Trade account", "percent": 5 }],
+  "taxes": [{ "label": "Sales tax", "rate": 8.25, "included": false }],
+  "payments": [
+    { "method": "gift-card", "label": "Gift card", "amount": 20 },
+    { "method": "card", "brand": "Mastercard", "last4": "0000", "reference": "AUTH 118820" }
+  ],
+  "totals": { "subtotal": 152.1, "discount": 7.61, "tax": 11.92, "total": 156.41, "paid": 156.41 },
+  "code": { "type": "bars", "value": "BHS-4471-0093" },
+  "footer": {
+    "returns": "Returns within 30 days with this receipt. Opened power tools may be exchanged, not refunded.",
+    "thanks": "Thanks for building with us"
+  },
+  "theme": "thermal",
+  "paper": "80mm"
+}
