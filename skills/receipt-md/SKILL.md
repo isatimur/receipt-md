@@ -120,3 +120,11 @@ Tell the user the output path, the theme and the paper, the computed total, and 
 - **Text looks small on A5.** Many items shrink the text to fit one page. Use A4 or a thermal roll.
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **An extra blank page prints.** Set margins to "None" and scale to 100%.
+
+## Related skills
+
+When the job grows past receipt-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/receipt-md.
+
+- `invoice-md`, when the sale starts as an invoice or quote: `/plugin install invoice-md@artifacts`
+- `shipping-md`, when the order also needs a packing slip: `/plugin install shipping-md@artifacts`
+- `voucher-md`, when the sale is a gift voucher: `/plugin install voucher-md@artifacts`
